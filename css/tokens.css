@@ -1,0 +1,87 @@
+/* =========================================================
+   Kit de design: tokens (cores, fontes, base)
+   Extraído do painel do projeto (fork do Rito, MIT). Ver LICENSE.
+   Claro por padrão; escuro com <html class="tema-escuro">.
+   Regra da paleta: grafite neutro; granada só no urgente; verde só no "ok".
+   ========================================================= */
+
+@font-face {
+  font-family: 'Inter Tight';
+  src: url('../fontes/inter-tight.woff2') format('woff2');
+  font-weight: 300 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('../fontes/bricolage-grotesque.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  /* fundo da página */
+  --kit-fundo: #f1f1f3;
+
+  /* superfícies e texto (nomes usados pelos componentes) */
+  --sl-grupo: #e9e9ec;     /* bloco cinza que agrupa */
+  --sl-interno: #fbfbfc;   /* card branco dentro do grupo */
+  --sl-tinta: #17191e;     /* texto principal / botão escuro */
+  --sl-suave: #85888f;     /* texto secundário */
+  --sl-linha: rgba(23, 25, 30, 0.06); /* divisórias */
+  --sl-icone: #f1f1f3;     /* fundo de ícone pequeno */
+
+  /* estados */
+  --sl-acento: #b8323f;    /* granada: urgente */
+  --sl-alerta: #5d6068;
+  --sl-ok: #2f8a62;
+
+  /* campos, hover, card escuro em foco */
+  --k-campo: #f4f3f0;
+  --k-hover: #f7f6f3;
+  --k-escuro: #16181d;
+  --k-escuro-2: #23262d;
+  --k-claro-no-escuro: #f1efeb;
+  --k-grafite-claro: #c9c6bf;
+  --r-acento: var(--sl-acento);
+
+  /* tipografia */
+  --kit-fonte: 'Inter Tight', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --kit-fonte-marca: 'Bricolage Grotesque', 'Inter Tight', sans-serif;
+
+  /* raios (para usar em telas novas) */
+  --kit-raio-grupo: 26px;
+  --kit-raio-card: 22px;
+  --kit-raio-campo: 14px;
+  --kit-raio-pilula: 999px;
+}
+
+html.tema-escuro {
+  --kit-fundo: #0f1013;
+  --sl-grupo: #16171b;
+  --sl-interno: #1d1e23;
+  --sl-tinta: #ececee;
+  --sl-suave: #8b8e96;
+  --sl-linha: rgba(255, 255, 255, 0.06);
+  --sl-icone: #26272d;
+  --sl-acento: #e0606b;
+  --sl-alerta: #a6a9b0;
+  --sl-ok: #5cb88e;
+  --k-campo: #222731;
+  --k-hover: #20242d;
+  --k-escuro: #0d0f13;
+  --k-escuro-2: #1a1d24;
+  --k-grafite-claro: #4a4f59;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: var(--kit-fonte);
+  background: var(--kit-fundo);
+  color: var(--sl-tinta);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 240ms ease, color 240ms ease;
+}
+.font-marca { font-family: var(--kit-fonte-marca); }
+.tabular-nums { font-variant-numeric: tabular-nums; }

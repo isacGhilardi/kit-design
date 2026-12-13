@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit de design · exemplo</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/componentes.css">
+<style>
+  .moldura { max-width: 1180px; margin: 0 auto; padding: 24px; }
+  .ico { width: 16px; height: 16px; }
+</style>
+</head>
+<body>
+<div class="moldura">
+<div class="sl-palco k-pagina">
+
+  <header class="k-topo">
+    <div class="min-w-0">
+      <div class="k-topo-linha">Exemplo do kit · HTML e CSS puros</div>
+      <h1 class="k-titulo">Painel</h1>
+    </div>
+    <div class="k-acoes">
+      <button class="k-botao" type="button" onclick="document.documentElement.classList.toggle('tema-escuro')">Claro / escuro</button>
+      <button class="k-botao k-botao-escuro" type="button">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg>Novo
+      </button>
+    </div>
+  </header>
+
+  <section class="k-grupo">
+    <div class="sl-cab k-cab">
+      <span class="sl-cab-icone"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+      <h2 class="sl-cab-titulo">Resumo</h2>
+      <button class="sl-cab-abrir" type="button" aria-label="Abrir"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg></button>
+    </div>
+    <div class="k-grade k-g4">
+      <div class="k-kpi"><div class="k-kpi-cab"><span class="sl-mini-icone">#</span>Itens</div><div class="k-kpi-valor">128</div><div class="k-kpi-nota">no total</div></div>
+      <div class="k-kpi" data-tom="urgente"><div class="k-kpi-cab"><span class="sl-mini-icone">!</span>Urgentes</div><div class="k-kpi-valor">4</div><div class="k-kpi-nota">vencem esta semana</div></div>
+      <div class="k-kpi" data-tom="ok"><div class="k-kpi-cab"><span class="sl-mini-icone">✓</span>Concluídos</div><div class="k-kpi-valor">37<small>este mês</small></div><div class="k-kpi-nota">+12% que o anterior</div></div>
+      <div class="k-kpi k-kpi-escuro"><div class="k-kpi-cab"><span class="sl-mini-icone">★</span>Em foco</div><div class="k-kpi-valor">9</div><div class="k-kpi-nota">um card escuro por tela</div></div>
+    </div>
+  </section>
+
+  <section class="k-grupo k-pasta">
+    <div class="sl-cab k-cab k-cab-com-meio">
+      <h2 class="sl-cab-titulo">Lista</h2>
+      <div class="k-cab-meio">
+        <label class="k-busca"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input placeholder="Buscar…"></label>
+      </div>
+      <div class="k-cab-extra">
+        <div class="k-chips">
+          <button class="k-chip" data-ativo="true" type="button">Todos <span>12</span></button>
+          <button class="k-chip" type="button">Abertos <span>8</span></button>
+          <button class="k-chip" type="button">Fechados <span>4</span></button>
+        </div>
+      </div>
+    </div>
+    <div class="k-tabela-caixa">
+      <table class="k-tabela">
+        <thead><tr><th>Nome</th><th>Situação</th><th class="k-num">Prazo</th></tr></thead>
+        <tbody>
+          <tr data-clicavel="true"><td><div class="k-celula-nome"><span class="sl-avatar" style="background:#efede8;color:#3a3631">AM</span><div class="min-w-0"><b>Ana Martins</b><small>Responsável: equipe A</small></div></div></td><td><span class="k-pilula" data-tom="urgente">Vence em 2 dias</span></td><td class="k-num">15/12</td></tr>
+          <tr data-clicavel="true"><td><div class="k-celula-nome"><span class="sl-avatar" style="background:#e9ebee;color:#2f343c">BS</span><div class="min-w-0"><b>Bruno Souza</b><small>Responsável: equipe B</small></div></div></td><td><span class="k-pilula" data-tom="ok">Resolvido</span></td><td class="k-num">10/12</td></tr>
+          <tr data-clicavel="true"><td><div class="k-celula-nome"><span class="sl-avatar" style="background:#e8ece9;color:#33413a">CL</span><div class="min-w-0"><b>Carla Lima</b><small>Responsável: equipe A</small></div></div></td><td><span class="k-pilula" data-tom="suave">Aguardando</span></td><td class="k-num">22/12</td></tr>
+        </tbody>
+      </table>
+      <div class="k-paginacao"><span>3 de 12 itens</span><div class="k-paginas"><button class="k-pag" disabled type="button">‹</button><button class="k-pag" data-ativo="true" type="button">1</button><button class="k-pag" type="button">2</button><button class="k-pag" type="button">›</button></div></div>
+    </div>
+  </section>
+
+  <div class="k-grade k-g2">
+    <section class="k-cartao">
+      <div class="sl-cab"><h2 class="sl-cab-titulo">Formulário</h2></div>
+      <div class="k-form k-form-2">
+        <label class="k-campo"><span>Nome</span><input class="k-input" placeholder="Digite"></label>
+        <label class="k-campo"><span>Data</span><input class="k-input" type="date"></label>
+        <label class="k-campo" style="grid-column:1/-1"><span>Observação</span><textarea class="k-textarea"></textarea></label>
+      </div>
+      <div class="k-modal-rodape"><button class="k-botao" type="button">Cancelar</button><button class="k-botao k-botao-escuro" type="button">Salvar</button></div>
+    </section>
+    <section class="k-cartao">
+      <div class="sl-cab"><h2 class="sl-cab-titulo">Abas, avisos e gráfico</h2></div>
+      <nav class="k-abas"><button data-ativo="true" type="button">Visão geral</button><button type="button">Detalhes <span>3</span></button><button type="button">Histórico</button></nav>
+      <div class="k-aviso-linha" data-tom="urgente" style="margin-top:14px">Aviso urgente em granada.</div>
+      <div class="k-grafico" style="margin-top:14px">
+        <div class="k-grafico-area" style="height:120px">
+          <div class="k-grafico-col"><div class="k-grafico-hastes"><i class="k-haste" style="height:40%"></i></div><span class="k-grafico-rotulo">set</span></div>
+          <div class="k-grafico-col"><div class="k-grafico-hastes"><i class="k-haste" style="height:65%"></i></div><span class="k-grafico-rotulo">out</span></div>
+          <div class="k-grafico-col"><div class="k-grafico-hastes"><i class="k-haste" data-serie="urgente" style="height:85%"></i></div><span class="k-grafico-rotulo">nov</span></div>
+          <div class="k-grafico-col" data-atual="true"><div class="k-grafico-hastes"><i class="k-haste" style="height:55%"></i></div><span class="k-grafico-rotulo">dez</span></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+</div>
+</div>
+</body>
+</html>
